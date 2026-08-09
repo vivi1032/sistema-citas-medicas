@@ -1,0 +1,101 @@
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+#inicio {
+    padding-top: 90px !important;
+    padding-bottom: 90px !important;
+}
+
+#inicio h1 {
+    font-weight: 700;
+    color: #174f8a;
+}
+
+#inicio p {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #5f6b76;
+}
+
+section h2 {
+    color: #174f8a;
+    font-weight: 600;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card-title {
+    color: #174f8a;
+    font-weight: 600;
+}
+
+#agendar {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+#listaCitas {
+    max-width: 800px;
+    margin: auto;
+}
+
+.cita {
+    background-color: white;
+    border-left: 5px solid #0d6efd;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+footer {
+    color: #66727e;
+    border-top: 1px solid #e2e6ea;
+}
+
+@media (max-width: 768px) {
+    #inicio {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+
+    #inicio h1 {
+        font-size: 2rem;
+    }
+
+    .navbar-nav {
+        margin-top: 10px;
+    }
+}
